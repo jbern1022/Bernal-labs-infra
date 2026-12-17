@@ -1,6 +1,7 @@
 # ADR 002: Containerization Strategy — Docker Compose over Bare Metal
 
 > **Note (2026-12-17):** Bernal Labs was renamed to Bernal Field Works. This record keeps the name used when it was written.
+
 ## Status
 Accepted
 
