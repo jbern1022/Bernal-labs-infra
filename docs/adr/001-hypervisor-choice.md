@@ -1,10 +1,11 @@
 # ADR 001: Hypervisor Selection — Proxmox VE over VMware ESXi
 
+> **Note (2026-12-17):** Bernal Labs was renamed to Bernal Field Works. This record keeps the name used when it was written.
 ## Status
 Accepted
 
 ## Context
-Bernal Field Works required a Type 1 hypervisor to host VMs and containers for a private cloud homelab. The primary candidates were Proxmox VE and VMware ESXi.
+Bernal Labs required a Type 1 hypervisor to host VMs and containers for a private cloud homelab. The primary candidates were Proxmox VE and VMware ESXi.
 
 ## Decision
 Selected Proxmox VE as the primary hypervisor.

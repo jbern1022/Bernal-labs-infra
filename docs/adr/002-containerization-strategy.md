@@ -1,10 +1,11 @@
 # ADR 002: Containerization Strategy — Docker Compose over Bare Metal
 
+> **Note (2026-12-17):** Bernal Labs was renamed to Bernal Field Works. This record keeps the name used when it was written.
 ## Status
 Accepted
 
 ## Context
-Bernal Field Works needed a strategy for deploying and managing 15+ services including reverse proxy, monitoring, auth, version control, password manager, and AI inference.
+Bernal Labs needed a strategy for deploying and managing 15+ services including reverse proxy, monitoring, auth, version control, password manager, and AI inference.
 
 ## Decision
 All services deployed as Docker containers managed via Docker Compose on a dedicated Ubuntu VM (docker-host), with exceptions for services requiring VM-level isolation.
