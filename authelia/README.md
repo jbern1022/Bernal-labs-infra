@@ -1,6 +1,6 @@
 # Authelia SSO
 
-Single sign-on authentication layer in front of all Bernal Labs services.
+Single sign-on authentication layer in front of all Bernal Field Works services.
 
 - Authentication backend: file-based (users_database.yml, not committed for security)
 - Access control: all *.josephbernal.com subdomains require one_factor auth

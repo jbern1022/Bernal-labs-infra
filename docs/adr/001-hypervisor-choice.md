@@ -4,7 +4,7 @@
 Accepted
 
 ## Context
-Bernal Labs required a Type 1 hypervisor to host VMs and containers for a private cloud homelab. The primary candidates were Proxmox VE and VMware ESXi.
+Bernal Field Works required a Type 1 hypervisor to host VMs and containers for a private cloud homelab. The primary candidates were Proxmox VE and VMware ESXi.
 
 ## Decision
 Selected Proxmox VE as the primary hypervisor.

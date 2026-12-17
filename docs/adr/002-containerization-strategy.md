@@ -4,7 +4,7 @@
 Accepted
 
 ## Context
-Bernal Labs needed a strategy for deploying and managing 15+ services including reverse proxy, monitoring, auth, version control, password manager, and AI inference.
+Bernal Field Works needed a strategy for deploying and managing 15+ services including reverse proxy, monitoring, auth, version control, password manager, and AI inference.
 
 ## Decision
 All services deployed as Docker containers managed via Docker Compose on a dedicated Ubuntu VM (docker-host), with exceptions for services requiring VM-level isolation.

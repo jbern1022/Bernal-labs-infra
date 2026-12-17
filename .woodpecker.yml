@@ -15,7 +15,7 @@ steps:
     commands:
       - gitleaks detect --source . -v --exit-code 1
 
-# Bernal Labs CI/CD
+# Bernal Field Works CI/CD
 # Both steps fail the pipeline (non-zero exit) on a problem: a broken compose
 # file, or a real secret caught before it can be merged. Neither step needs
 # docker socket access -- `docker compose config` only parses/renders the
